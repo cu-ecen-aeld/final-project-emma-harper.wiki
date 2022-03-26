@@ -57,4 +57,4 @@ Kenneth Jones:
 * need to fill in what each of us is doing
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule Overview](https://github.com/cu-ecen-aeld/final-project-emma-harper/wiki/Schedule-Overview)
