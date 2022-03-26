@@ -12,6 +12,7 @@ TBD: Mention hardware platform you plan to use. Include additional detail about 
 We plan to source the following hardware for our project independent from the departments supply 
 * 2x - Raspberry Pi 3b 
 * 1x - Raspberry Pi Sense Hat 
+* 1x - Hosted RabbitMQ server
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
