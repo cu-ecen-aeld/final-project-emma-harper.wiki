@@ -42,13 +42,9 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot Repository for the consumer [TBD]
+Consumer application code and relative buildroot image [Consumer Repository](https://github.com/cu-ecen-aeld/final-project-emma-harper)
 
-Buildroot Repository for the producer [TBD]
-
-Consumer application code will be hosted in in a repository at [TBD]
-
-Producer application code will be hosted in in a repository at [TBD]
+Producer application code and relative buildroot image [Producer Repository](https://github.com/cu-ecen-aeld/final-project-kejo1166)
 
 We do not need any additional repositories. 
 
