@@ -22,6 +22,7 @@ TBD: Mention any content covered in previous assignments, lectures, or book sect
 
 * Cross compilation of code for Buildroot and Yocto
 * Build scripts for Buildroot and Yocto
+* Daemon server script
 
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
@@ -30,7 +31,8 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 * New sense hat driver
 * Using Python in modules
 * Connecting to a cloud server
-* Using a messaging broker
+* Using a messaging broker - RabbitMQ
+* Using MQTT API
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
@@ -40,11 +42,15 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository for the consumer [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Buildroot Repository for the producer [TBD]
 
-We request X additional repositories for application Y and Z.
+Consumer application code will be hosted in in a repository at [TBD]
+
+Producer application code will be hosted in in a repository at [TBD]
+
+We do not need any additional repositories. 
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
@@ -52,9 +58,9 @@ TBD: list members. List high level role in the project for each member
 
 ## Team project members:
 Emma Harper:
-* need to fill in what each of us is doing
+* create image for consumer and use raspberry pi to get sensor information from producer and push information to the cloud.
 Kenneth Jones:
-* need to fill in what each of us is doing
+* create image for producer and use the raspberry pi sense hat to obtain sensor measurements. 
 
 # Schedule Page
 [Schedule Overview](https://github.com/cu-ecen-aeld/final-project-emma-harper/wiki/Schedule-Overview)
