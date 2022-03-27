@@ -3,9 +3,9 @@
 | --------- | ------ | ------| ---------- |
 | Sprint 1 | Not Started  | Emma Harper | Consumer image bring up for Raspberry Pi |
 | Sprint 1 | Not Started  | Kenneth Jones | Producer image bring up for Raspberry Pi |
-| Sprint 2 | Not Started  | Emma Harper | Establish I2C driver within raspberry pi image |
+| Sprint 2 | Not Started  | Emma Harper | Establish SPI driver within raspberry pi image |
 | Sprint 2 | Not Started  | Kenneth Jones | Establish I2C driver within raspberry pi image |
-| Sprint 3 | Not Started  | Emma Harper | Develop I2C communication with LED display |
+| Sprint 3 | Not Started  | Emma Harper | Develop SPI communication with LED display |
 | Sprint 3 | Not Started  | Emma Harper | Develop communication with RabbitMQ server to consume messages |
 | Sprint 3 | Not Started  | Emma Harper | Develop communication with Cloud4RPi server to publish messages |
 | Sprint 3 | Not Started  | Emma Harper | Integrate consuming messages from RabbitMQ and displaying on LED display |
