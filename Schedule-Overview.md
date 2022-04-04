@@ -1,7 +1,7 @@
 
 | Target Milestone | Status | Owner | Issue Link |
 | --------- | ------ | ------| ---------- |
-| Sprint 1 | Compeleted  | Emma Harper | [Consumer image bring up for Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-emma-harper/issues/2) |
+| Sprint 1 | Completed  | Emma Harper | [Consumer image bring up for Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-emma-harper/issues/2) |
 | Sprint 1 | Completed  | Kenneth Jones | [Producer image bring up for Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-emma-harper/issues/1) |
 | Sprint 2 | Not Started  | Emma Harper | [Establish SPI driver within raspberry pi image](https://github.com/cu-ecen-aeld/final-project-emma-harper/issues/5) |
 | Sprint 2 | Completed  | Kenneth Jones | [Establish I2C driver within raspberry pi image](https://github.com/cu-ecen-aeld/final-project-emma-harper/issues/3) |
