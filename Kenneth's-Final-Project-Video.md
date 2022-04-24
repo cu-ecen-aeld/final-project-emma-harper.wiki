@@ -1,7 +1,7 @@
 This page provide's an overview of Kenneth's contribution to the AESD Final Project.
 
 # Video Outline
-See <TODO: insert link to video>
+See [Sense Hat Live - Producer Demo](https://drive.google.com/file/d/1fMOgebl5HFixd3Z34QjP_qrLuM3SSpnC/view?usp=sharing)
 
 The video demonstrates:
 
