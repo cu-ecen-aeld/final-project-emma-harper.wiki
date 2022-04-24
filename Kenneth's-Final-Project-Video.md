@@ -16,7 +16,7 @@ My most difficult challenge when implementing this project were:
 
 * Determining which buildroot packages are required to have the desired functionality
 * Building python packages that are not standard python packages (i.e. setup.py not included in root packages directory) 
-...
+
 # Lessons Learned
 The most important topics I learned from this project were:
 
