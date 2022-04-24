@@ -1,18 +1,21 @@
-This page provide's an overview of <studentname's> contribution to the AESD Final Project
+This page provide's an overview of Kenneth's contribution to the AESD Final Project.
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
 
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Automatic start of the sense hat live application with LED indicators
+* RabbitMQ server
+* Publishing of message from the sense hat live application
+* Shutdown of the application
+* Manipulation the sense hat sensor values
+
 # Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
+* Determining which buildroot packages are required to have the desired functionality
+* Building python packages that are not standard python packages (i.e. setup.py not included in root packages directory) 
 ...
 # Lessons Learned
 The most important topics I learned from this project were:
