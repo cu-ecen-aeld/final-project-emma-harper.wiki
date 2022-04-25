@@ -11,12 +11,12 @@ The video demonstrates:
 # Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
+* Figuring out why pip wouldnt work on the raspberry pi and working around package dependencies.
+* Using python in the consumer code to pull from the rabbitMQ server.  
 ...
 # Lessons Learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
+* How to implement a python program with buildroot and externally install hosted python packages
+* How to use web based servers, such as rabbitMQ and cloud4RPi to push and pull relative data
 * ...
