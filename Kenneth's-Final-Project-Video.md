@@ -24,5 +24,5 @@ The most important topics I learned from this project were:
 * Setting up WIFI on a raspberry pi using buildroot and command line
 * Understanding buildroot log output.  The output logs are bit verbose; however, they provide good detail to build issues
 * Setting up and managing a RabbitMQ server
-* Using Cloud4Rpi's platform and MQTT API.
+* Understanding Cloud4Rpi's platform and MQTT API.
 * Using pika to create a robust RabbitMQ producer and consumer driver
