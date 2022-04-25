@@ -1,7 +1,7 @@
 This page provide's an overview of Emma Harper’s contribution to the AESD Final Project
 
 # Video Outline
-See [Emma’s demo link](https://drive.google.com/file/d/10lp3KpNfh1FjO21v2WJxKY2a7fcdhITF/view?usp=drivesdk)
+See [Emma’s demo video link](https://drive.google.com/file/d/10lp3KpNfh1FjO21v2WJxKY2a7fcdhITF/view?usp=drivesdk)
 
 The video demonstrates:
 
