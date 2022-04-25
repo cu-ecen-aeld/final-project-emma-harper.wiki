@@ -1,7 +1,7 @@
 This page provide's an overview of Emma Harper’s contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See https://youtu.be/b-ExT8jWeHI
 
 The video demonstrates:
 
