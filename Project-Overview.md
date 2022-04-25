@@ -81,3 +81,8 @@ Kenneth Jones:
 
 # Schedule Page
 [Schedule Overview](https://github.com/cu-ecen-aeld/final-project-emma-harper/wiki/Schedule-Overview)
+
+# Student Video Demos
+[Emma’s Demo](https://github.com/cu-ecen-aeld/final-project-emma-harper/wiki/Emma's-Final-Project-Video)
+
+[Kenneth’s Demo](https://github.com/cu-ecen-aeld/final-project-emma-harper/wiki/Kenneth's-Final-Project-Video)
