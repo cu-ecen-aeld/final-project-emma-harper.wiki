@@ -8,7 +8,6 @@ The video demonstrates:
 * Automatic start of the sense hat live application with LED indicators
 * RabbitMQ server
 * Publishing of message from the sense hat live application
-* Shutdown of the application
 * Manipulation the sense hat sensor values
 
 # Challenges
