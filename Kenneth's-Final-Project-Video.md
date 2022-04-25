@@ -20,6 +20,9 @@ My most difficult challenge when implementing this project were:
 # Lessons Learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
-* ...
+* Working with buildroot to create custom packages (specifically with python)
+* Setting up WIFI on a raspberry pi using buildroot and command line
+* Understanding buildroot log output.  The output logs are bit verbose; however, they provide good detail to build issues
+* Setting up and managing a RabbitMQ server
+* Using Cloud4Rpi's platform and MQTT API.
+* Using pika to create a robust RabbitMQ producer and consumer driver
